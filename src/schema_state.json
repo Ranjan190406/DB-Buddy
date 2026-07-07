@@ -1,0 +1,116 @@
+{
+  "order_items": {
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "INTEGER",
+        "nullable": true
+      },
+      {
+        "name": "product_id",
+        "type": "INTEGER",
+        "nullable": true
+      },
+      {
+        "name": "quantity",
+        "type": "INTEGER",
+        "nullable": true
+      }
+    ],
+    "primary_key": {
+      "name": null,
+      "constrained_columns": []
+    },
+    "foreign_keys": [],
+    "indexes": [],
+    "row_count": 3
+  },
+  "orders": {
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "INTEGER",
+        "nullable": true
+      },
+      {
+        "name": "user_id",
+        "type": "INTEGER",
+        "nullable": true
+      },
+      {
+        "name": "amount",
+        "type": "REAL",
+        "nullable": true
+      },
+      {
+        "name": "order_date",
+        "type": "TEXT",
+        "nullable": true
+      }
+    ],
+    "primary_key": {
+      "name": null,
+      "constrained_columns": []
+    },
+    "foreign_keys": [],
+    "indexes": [],
+    "row_count": 2
+  },
+  "products": {
+    "columns": [
+      {
+        "name": "product_id",
+        "type": "INTEGER",
+        "nullable": true
+      },
+      {
+        "name": "name",
+        "type": "TEXT",
+        "nullable": true
+      },
+      {
+        "name": "price",
+        "type": "REAL",
+        "nullable": true
+      }
+    ],
+    "primary_key": {
+      "name": null,
+      "constrained_columns": []
+    },
+    "foreign_keys": [],
+    "indexes": [],
+    "row_count": 2
+  },
+  "users": {
+    "columns": [
+      {
+        "name": "user_id",
+        "type": "INTEGER",
+        "nullable": true
+      },
+      {
+        "name": "name",
+        "type": "TEXT",
+        "nullable": true
+      },
+      {
+        "name": "email",
+        "type": "TEXT",
+        "nullable": true
+      },
+      {
+        "name": "signup_date",
+        "type": "TEXT",
+        "nullable": true
+      }
+    ],
+    "primary_key": {
+      "name": null,
+      "constrained_columns": []
+    },
+    "foreign_keys": [],
+    "indexes": [],
+    "row_count": 3
+  }
+}

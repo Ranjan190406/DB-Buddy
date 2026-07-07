@@ -1,0 +1,72 @@
+{
+  "8106fe63f637f9add4e09d6e2622b5ee": {
+    "payment_kpi": [
+      "_id",
+      "payment_id",
+      "user_id",
+      "username",
+      "email",
+      "location",
+      "gateway",
+      "plan_type",
+      "status",
+      "amount",
+      "platform",
+      "payment_date"
+    ],
+    "subscription_kpi_final": [
+      "_id",
+      "uid",
+      "uname",
+      "plan",
+      "platform",
+      "city",
+      "status",
+      "dt",
+      "embedding"
+    ],
+    "playback_kpi_final": [
+      "_id",
+      "uid",
+      "uname",
+      "cid",
+      "cname",
+      "genre",
+      "rating",
+      "platform",
+      "watch_hr",
+      "completion",
+      "city",
+      "dt",
+      "embedding"
+    ],
+    "watchlist_kpi": [
+      "_id",
+      "user_id",
+      "username",
+      "email",
+      "location",
+      "content_id",
+      "content_name",
+      "genre",
+      "maturity_rating",
+      "platform",
+      "added_at"
+    ],
+    "download_kpi_final": [
+      "_id",
+      "download_id",
+      "user_id",
+      "username",
+      "email",
+      "location",
+      "content_id",
+      "content_name",
+      "genre",
+      "maturity_rating",
+      "platform",
+      "download_time",
+      "embedding"
+    ]
+  }
+}

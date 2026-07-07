@@ -1,0 +1,1362 @@
+Total models found: 340
+============================================================
+ID: google/gemini-3.1-flash-image
+Name: Google: Nano Banana 2 (Gemini 3.1 Flash Image)
+Context Length: 131072
+----------------------------------------
+ID: google/gemini-3-pro-image
+Name: Google: Nano Banana Pro (Gemini 3 Pro Image)
+Context Length: 65536
+----------------------------------------
+ID: cohere/north-mini-code:free
+Name: Cohere: North Mini Code (free)
+Context Length: 256000
+----------------------------------------
+ID: z-ai/glm-5.2
+Name: Z.ai: GLM 5.2
+Context Length: 1048576
+----------------------------------------
+ID: openrouter/fusion
+Name: OpenRouter: Fusion
+Context Length: 1000000
+----------------------------------------
+ID: moonshotai/kimi-k2.7-code
+Name: MoonshotAI: Kimi K2.7 Code
+Context Length: 262144
+----------------------------------------
+ID: ~anthropic/claude-fable-latest
+Name: Anthropic: Claude Fable Latest
+Context Length: 1000000
+----------------------------------------
+ID: anthropic/claude-fable-5
+Name: Anthropic: Claude Fable 5
+Context Length: 1000000
+----------------------------------------
+ID: nex-agi/nex-n2-pro
+Name: Nex AGI: Nex-N2-Pro
+Context Length: 262144
+----------------------------------------
+ID: nvidia/nemotron-3.5-content-safety:free
+Name: NVIDIA: Nemotron 3.5 Content Safety (free)
+Context Length: 128000
+----------------------------------------
+ID: nvidia/nemotron-3-ultra-550b-a55b:free
+Name: NVIDIA: Nemotron 3 Ultra (free)
+Context Length: 1000000
+----------------------------------------
+ID: nvidia/nemotron-3-ultra-550b-a55b
+Name: NVIDIA: Nemotron 3 Ultra
+Context Length: 1000000
+----------------------------------------
+ID: qwen/qwen3.7-plus
+Name: Qwen: Qwen3.7 Plus
+Context Length: 1000000
+----------------------------------------
+ID: minimax/minimax-m3
+Name: MiniMax: MiniMax M3
+Context Length: 1048576
+----------------------------------------
+ID: stepfun/step-3.7-flash
+Name: StepFun: Step 3.7 Flash
+Context Length: 256000
+----------------------------------------
+ID: anthropic/claude-opus-4.8-fast
+Name: Anthropic: Claude Opus 4.8 (Fast)
+Context Length: 1000000
+----------------------------------------
+ID: anthropic/claude-opus-4.8
+Name: Anthropic: Claude Opus 4.8
+Context Length: 1000000
+----------------------------------------
+ID: qwen/qwen3.7-max
+Name: Qwen: Qwen3.7 Max
+Context Length: 1000000
+----------------------------------------
+ID: x-ai/grok-build-0.1
+Name: xAI: Grok Build 0.1
+Context Length: 256000
+----------------------------------------
+ID: google/gemini-3.5-flash
+Name: Google: Gemini 3.5 Flash
+Context Length: 1048576
+----------------------------------------
+ID: anthropic/claude-opus-4.7-fast
+Name: Anthropic: Claude Opus 4.7 (Fast)
+Context Length: 1000000
+----------------------------------------
+ID: perceptron/perceptron-mk1
+Name: Perceptron: Perceptron Mk1
+Context Length: 32768
+----------------------------------------
+ID: inclusionai/ring-2.6-1t
+Name: inclusionAI: Ring-2.6-1T
+Context Length: 262144
+----------------------------------------
+ID: google/gemini-3.1-flash-lite
+Name: Google: Gemini 3.1 Flash Lite
+Context Length: 1048576
+----------------------------------------
+ID: openai/gpt-chat-latest
+Name: OpenAI: GPT Chat Latest
+Context Length: 400000
+----------------------------------------
+ID: x-ai/grok-4.3
+Name: xAI: Grok 4.3
+Context Length: 1000000
+----------------------------------------
+ID: ibm-granite/granite-4.1-8b
+Name: IBM: Granite 4.1 8B
+Context Length: 131072
+----------------------------------------
+ID: mistralai/mistral-medium-3-5
+Name: Mistral: Mistral Medium 3.5
+Context Length: 262144
+----------------------------------------
+ID: openrouter/owl-alpha
+Name: Owl Alpha
+Context Length: 1048756
+----------------------------------------
+ID: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
+Name: NVIDIA: Nemotron 3 Nano Omni (free)
+Context Length: 256000
+----------------------------------------
+ID: poolside/laguna-xs.2:free
+Name: Poolside: Laguna XS.2 (free)
+Context Length: 262144
+----------------------------------------
+ID: poolside/laguna-xs.2
+Name: Poolside: Laguna XS.2
+Context Length: 262144
+----------------------------------------
+ID: poolside/laguna-m.1:free
+Name: Poolside: Laguna M.1 (free)
+Context Length: 262144
+----------------------------------------
+ID: poolside/laguna-m.1
+Name: Poolside: Laguna M.1
+Context Length: 262144
+----------------------------------------
+ID: ~anthropic/claude-haiku-latest
+Name: Anthropic Claude Haiku Latest
+Context Length: 200000
+----------------------------------------
+ID: ~openai/gpt-mini-latest
+Name: OpenAI GPT Mini Latest
+Context Length: 400000
+----------------------------------------
+ID: ~google/gemini-pro-latest
+Name: Google Gemini Pro Latest
+Context Length: 1048576
+----------------------------------------
+ID: ~moonshotai/kimi-latest
+Name: MoonshotAI Kimi Latest
+Context Length: 262144
+----------------------------------------
+ID: ~google/gemini-flash-latest
+Name: Google Gemini Flash Latest
+Context Length: 1048576
+----------------------------------------
+ID: ~anthropic/claude-sonnet-latest
+Name: Anthropic Claude Sonnet Latest
+Context Length: 1000000
+----------------------------------------
+ID: ~openai/gpt-latest
+Name: OpenAI GPT Latest
+Context Length: 1050000
+----------------------------------------
+ID: qwen/qwen3.5-plus-20260420
+Name: Qwen: Qwen3.5 Plus 2026-04-20
+Context Length: 1000000
+----------------------------------------
+ID: qwen/qwen3.6-flash
+Name: Qwen: Qwen3.6 Flash
+Context Length: 1000000
+----------------------------------------
+ID: qwen/qwen3.6-35b-a3b
+Name: Qwen: Qwen3.6 35B A3B
+Context Length: 262144
+----------------------------------------
+ID: qwen/qwen3.6-max-preview
+Name: Qwen: Qwen3.6 Max Preview
+Context Length: 262144
+----------------------------------------
+ID: qwen/qwen3.6-27b
+Name: Qwen: Qwen3.6 27B
+Context Length: 262144
+----------------------------------------
+ID: openai/gpt-5.5-pro
+Name: OpenAI: GPT-5.5 Pro
+Context Length: 1050000
+----------------------------------------
+ID: openai/gpt-5.5
+Name: OpenAI: GPT-5.5
+Context Length: 1050000
+----------------------------------------
+ID: deepseek/deepseek-v4-pro
+Name: DeepSeek: DeepSeek V4 Pro
+Context Length: 1048576
+----------------------------------------
+ID: deepseek/deepseek-v4-flash
+Name: DeepSeek: DeepSeek V4 Flash
+Context Length: 1048576
+----------------------------------------
+ID: inclusionai/ling-2.6-1t
+Name: inclusionAI: Ling-2.6-1T
+Context Length: 262144
+----------------------------------------
+ID: tencent/hy3-preview
+Name: Tencent: Hy3 preview
+Context Length: 262144
+----------------------------------------
+ID: xiaomi/mimo-v2.5-pro
+Name: Xiaomi: MiMo-V2.5-Pro
+Context Length: 1048576
+----------------------------------------
+ID: xiaomi/mimo-v2.5
+Name: Xiaomi: MiMo-V2.5
+Context Length: 1048576
+----------------------------------------
+ID: openai/gpt-5.4-image-2
+Name: OpenAI: GPT-5.4 Image 2
+Context Length: 272000
+----------------------------------------
+ID: inclusionai/ling-2.6-flash
+Name: inclusionAI: Ling-2.6-flash
+Context Length: 262144
+----------------------------------------
+ID: ~anthropic/claude-opus-latest
+Name: Anthropic: Claude Opus Latest
+Context Length: 1000000
+----------------------------------------
+ID: openrouter/pareto-code
+Name: Pareto Code Router
+Context Length: 2000000
+----------------------------------------
+ID: moonshotai/kimi-k2.6
+Name: MoonshotAI: Kimi K2.6
+Context Length: 262144
+----------------------------------------
+ID: anthropic/claude-opus-4.7
+Name: Anthropic: Claude Opus 4.7
+Context Length: 1000000
+----------------------------------------
+ID: anthropic/claude-opus-4.6-fast
+Name: Anthropic: Claude Opus 4.6 (Fast)
+Context Length: 1000000
+----------------------------------------
+ID: z-ai/glm-5.1
+Name: Z.ai: GLM 5.1
+Context Length: 202752
+----------------------------------------
+ID: google/gemma-4-26b-a4b-it:free
+Name: Google: Gemma 4 26B A4B  (free)
+Context Length: 262144
+----------------------------------------
+ID: google/gemma-4-26b-a4b-it
+Name: Google: Gemma 4 26B A4B 
+Context Length: 262144
+----------------------------------------
+ID: google/gemma-4-31b-it:free
+Name: Google: Gemma 4 31B (free)
+Context Length: 262144
+----------------------------------------
+ID: google/gemma-4-31b-it
+Name: Google: Gemma 4 31B
+Context Length: 262144
+----------------------------------------
+ID: qwen/qwen3.6-plus
+Name: Qwen: Qwen3.6 Plus
+Context Length: 1000000
+----------------------------------------
+ID: z-ai/glm-5v-turbo
+Name: Z.ai: GLM 5V Turbo
+Context Length: 202752
+----------------------------------------
+ID: arcee-ai/trinity-large-thinking
+Name: Arcee AI: Trinity Large Thinking
+Context Length: 262144
+----------------------------------------
+ID: x-ai/grok-4.20-multi-agent
+Name: xAI: Grok 4.20 Multi-Agent
+Context Length: 2000000
+----------------------------------------
+ID: x-ai/grok-4.20
+Name: xAI: Grok 4.20
+Context Length: 2000000
+----------------------------------------
+ID: google/lyria-3-pro-preview
+Name: Google: Lyria 3 Pro Preview
+Context Length: 1048576
+----------------------------------------
+ID: google/lyria-3-clip-preview
+Name: Google: Lyria 3 Clip Preview
+Context Length: 1048576
+----------------------------------------
+ID: kwaipilot/kat-coder-pro-v2
+Name: Kwaipilot: KAT-Coder-Pro V2
+Context Length: 256000
+----------------------------------------
+ID: rekaai/reka-edge
+Name: Reka Edge
+Context Length: 16384
+----------------------------------------
+ID: minimax/minimax-m2.7
+Name: MiniMax: MiniMax M2.7
+Context Length: 204800
+----------------------------------------
+ID: openai/gpt-5.4-nano
+Name: OpenAI: GPT-5.4 Nano
+Context Length: 400000
+----------------------------------------
+ID: openai/gpt-5.4-mini
+Name: OpenAI: GPT-5.4 Mini
+Context Length: 400000
+----------------------------------------
+ID: mistralai/mistral-small-2603
+Name: Mistral: Mistral Small 4
+Context Length: 262144
+----------------------------------------
+ID: z-ai/glm-5-turbo
+Name: Z.ai: GLM 5 Turbo
+Context Length: 262144
+----------------------------------------
+ID: nvidia/nemotron-3-super-120b-a12b:free
+Name: NVIDIA: Nemotron 3 Super (free)
+Context Length: 1000000
+----------------------------------------
+ID: nvidia/nemotron-3-super-120b-a12b
+Name: NVIDIA: Nemotron 3 Super
+Context Length: 1000000
+----------------------------------------
+ID: bytedance-seed/seed-2.0-lite
+Name: ByteDance Seed: Seed-2.0-Lite
+Context Length: 262144
+----------------------------------------
+ID: qwen/qwen3.5-9b
+Name: Qwen: Qwen3.5-9B
+Context Length: 262144
+----------------------------------------
+ID: openai/gpt-5.4-pro
+Name: OpenAI: GPT-5.4 Pro
+Context Length: 1050000
+----------------------------------------
+ID: openai/gpt-5.4
+Name: OpenAI: GPT-5.4
+Context Length: 1050000
+----------------------------------------
+ID: inception/mercury-2
+Name: Inception: Mercury 2
+Context Length: 128000
+----------------------------------------
+ID: openai/gpt-5.3-chat
+Name: OpenAI: GPT-5.3 Chat
+Context Length: 128000
+----------------------------------------
+ID: google/gemini-3.1-flash-lite-preview
+Name: Google: Gemini 3.1 Flash Lite Preview
+Context Length: 1048576
+----------------------------------------
+ID: bytedance-seed/seed-2.0-mini
+Name: ByteDance Seed: Seed-2.0-Mini
+Context Length: 262144
+----------------------------------------
+ID: google/gemini-3.1-flash-image-preview
+Name: Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)
+Context Length: 131072
+----------------------------------------
+ID: qwen/qwen3.5-35b-a3b
+Name: Qwen: Qwen3.5-35B-A3B
+Context Length: 262144
+----------------------------------------
+ID: qwen/qwen3.5-27b
+Name: Qwen: Qwen3.5-27B
+Context Length: 262144
+----------------------------------------
+ID: qwen/qwen3.5-122b-a10b
+Name: Qwen: Qwen3.5-122B-A10B
+Context Length: 262144
+----------------------------------------
+ID: qwen/qwen3.5-flash-02-23
+Name: Qwen: Qwen3.5-Flash
+Context Length: 1000000
+----------------------------------------
+ID: liquid/lfm-2-24b-a2b
+Name: LiquidAI: LFM2-24B-A2B
+Context Length: 128000
+----------------------------------------
+ID: google/gemini-3.1-pro-preview-customtools
+Name: Google: Gemini 3.1 Pro Preview Custom Tools
+Context Length: 1048756
+----------------------------------------
+ID: openai/gpt-5.3-codex
+Name: OpenAI: GPT-5.3-Codex
+Context Length: 400000
+----------------------------------------
+ID: aion-labs/aion-2.0
+Name: AionLabs: Aion-2.0
+Context Length: 131072
+----------------------------------------
+ID: google/gemini-3.1-pro-preview
+Name: Google: Gemini 3.1 Pro Preview
+Context Length: 1048576
+----------------------------------------
+ID: anthropic/claude-sonnet-4.6
+Name: Anthropic: Claude Sonnet 4.6
+Context Length: 1000000
+----------------------------------------
+ID: qwen/qwen3.5-plus-02-15
+Name: Qwen: Qwen3.5 Plus 2026-02-15
+Context Length: 1000000
+----------------------------------------
+ID: qwen/qwen3.5-397b-a17b
+Name: Qwen: Qwen3.5 397B A17B
+Context Length: 256000
+----------------------------------------
+ID: minimax/minimax-m2.5
+Name: MiniMax: MiniMax M2.5
+Context Length: 204800
+----------------------------------------
+ID: z-ai/glm-5
+Name: Z.ai: GLM 5
+Context Length: 202752
+----------------------------------------
+ID: qwen/qwen3-max-thinking
+Name: Qwen: Qwen3 Max Thinking
+Context Length: 262144
+----------------------------------------
+ID: anthropic/claude-opus-4.6
+Name: Anthropic: Claude Opus 4.6
+Context Length: 1000000
+----------------------------------------
+ID: qwen/qwen3-coder-next
+Name: Qwen: Qwen3 Coder Next
+Context Length: 262144
+----------------------------------------
+ID: openrouter/free
+Name: Free Models Router
+Context Length: 200000
+----------------------------------------
+ID: stepfun/step-3.5-flash
+Name: StepFun: Step 3.5 Flash
+Context Length: 262144
+----------------------------------------
+ID: moonshotai/kimi-k2.5
+Name: MoonshotAI: Kimi K2.5
+Context Length: 262144
+----------------------------------------
+ID: upstage/solar-pro-3
+Name: Upstage: Solar Pro 3
+Context Length: 128000
+----------------------------------------
+ID: minimax/minimax-m2-her
+Name: MiniMax: MiniMax M2-her
+Context Length: 65536
+----------------------------------------
+ID: writer/palmyra-x5
+Name: Writer: Palmyra X5
+Context Length: 1040000
+----------------------------------------
+ID: liquid/lfm-2.5-1.2b-thinking:free
+Name: LiquidAI: LFM2.5-1.2B-Thinking (free)
+Context Length: 32768
+----------------------------------------
+ID: liquid/lfm-2.5-1.2b-instruct:free
+Name: LiquidAI: LFM2.5-1.2B-Instruct (free)
+Context Length: 32768
+----------------------------------------
+ID: openai/gpt-audio
+Name: OpenAI: GPT Audio
+Context Length: 128000
+----------------------------------------
+ID: openai/gpt-audio-mini
+Name: OpenAI: GPT Audio Mini
+Context Length: 128000
+----------------------------------------
+ID: z-ai/glm-4.7-flash
+Name: Z.ai: GLM 4.7 Flash
+Context Length: 202752
+----------------------------------------
+ID: openai/gpt-5.2-codex
+Name: OpenAI: GPT-5.2-Codex
+Context Length: 400000
+----------------------------------------
+ID: bytedance-seed/seed-1.6-flash
+Name: ByteDance Seed: Seed 1.6 Flash
+Context Length: 262144
+----------------------------------------
+ID: bytedance-seed/seed-1.6
+Name: ByteDance Seed: Seed 1.6
+Context Length: 262144
+----------------------------------------
+ID: minimax/minimax-m2.1
+Name: MiniMax: MiniMax M2.1
+Context Length: 204800
+----------------------------------------
+ID: z-ai/glm-4.7
+Name: Z.ai: GLM 4.7
+Context Length: 202752
+----------------------------------------
+ID: google/gemini-3-flash-preview
+Name: Google: Gemini 3 Flash Preview
+Context Length: 1048576
+----------------------------------------
+ID: nvidia/nemotron-3-nano-30b-a3b:free
+Name: NVIDIA: Nemotron 3 Nano 30B A3B (free)
+Context Length: 256000
+----------------------------------------
+ID: nvidia/nemotron-3-nano-30b-a3b
+Name: NVIDIA: Nemotron 3 Nano 30B A3B
+Context Length: 262144
+----------------------------------------
+ID: openai/gpt-5.2-chat
+Name: OpenAI: GPT-5.2 Chat
+Context Length: 128000
+----------------------------------------
+ID: openai/gpt-5.2-pro
+Name: OpenAI: GPT-5.2 Pro
+Context Length: 400000
+----------------------------------------
+ID: openai/gpt-5.2
+Name: OpenAI: GPT-5.2
+Context Length: 400000
+----------------------------------------
+ID: mistralai/devstral-2512
+Name: Mistral: Devstral 2 2512
+Context Length: 262144
+----------------------------------------
+ID: relace/relace-search
+Name: Relace: Relace Search
+Context Length: 256000
+----------------------------------------
+ID: z-ai/glm-4.6v
+Name: Z.ai: GLM 4.6V
+Context Length: 131072
+----------------------------------------
+ID: essentialai/rnj-1-instruct
+Name: EssentialAI: Rnj 1 Instruct
+Context Length: 32768
+----------------------------------------
+ID: openrouter/bodybuilder
+Name: Body Builder (beta)
+Context Length: 128000
+----------------------------------------
+ID: openai/gpt-5.1-codex-max
+Name: OpenAI: GPT-5.1-Codex-Max
+Context Length: 400000
+----------------------------------------
+ID: amazon/nova-2-lite-v1
+Name: Amazon: Nova 2 Lite
+Context Length: 1000000
+----------------------------------------
+ID: mistralai/ministral-14b-2512
+Name: Mistral: Ministral 3 14B 2512
+Context Length: 262144
+----------------------------------------
+ID: mistralai/ministral-8b-2512
+Name: Mistral: Ministral 3 8B 2512
+Context Length: 262144
+----------------------------------------
+ID: mistralai/ministral-3b-2512
+Name: Mistral: Ministral 3 3B 2512
+Context Length: 131072
+----------------------------------------
+ID: mistralai/mistral-large-2512
+Name: Mistral: Mistral Large 3 2512
+Context Length: 262144
+----------------------------------------
+ID: arcee-ai/trinity-mini
+Name: Arcee AI: Trinity Mini
+Context Length: 131072
+----------------------------------------
+ID: deepseek/deepseek-v3.2
+Name: DeepSeek: DeepSeek V3.2
+Context Length: 131072
+----------------------------------------
+ID: prime-intellect/intellect-3
+Name: Prime Intellect: INTELLECT-3
+Context Length: 131072
+----------------------------------------
+ID: anthropic/claude-opus-4.5
+Name: Anthropic: Claude Opus 4.5
+Context Length: 200000
+----------------------------------------
+ID: allenai/olmo-3-32b-think
+Name: AllenAI: Olmo 3 32B Think
+Context Length: 65536
+----------------------------------------
+ID: google/gemini-3-pro-image-preview
+Name: Google: Nano Banana Pro (Gemini 3 Pro Image Preview)
+Context Length: 65536
+----------------------------------------
+ID: deepcogito/cogito-v2.1-671b
+Name: Deep Cogito: Cogito v2.1 671B
+Context Length: 128000
+----------------------------------------
+ID: openai/gpt-5.1
+Name: OpenAI: GPT-5.1
+Context Length: 400000
+----------------------------------------
+ID: openai/gpt-5.1-chat
+Name: OpenAI: GPT-5.1 Chat
+Context Length: 128000
+----------------------------------------
+ID: openai/gpt-5.1-codex
+Name: OpenAI: GPT-5.1-Codex
+Context Length: 400000
+----------------------------------------
+ID: openai/gpt-5.1-codex-mini
+Name: OpenAI: GPT-5.1-Codex-Mini
+Context Length: 400000
+----------------------------------------
+ID: moonshotai/kimi-k2-thinking
+Name: MoonshotAI: Kimi K2 Thinking
+Context Length: 262144
+----------------------------------------
+ID: amazon/nova-premier-v1
+Name: Amazon: Nova Premier 1.0
+Context Length: 1000000
+----------------------------------------
+ID: perplexity/sonar-pro-search
+Name: Perplexity: Sonar Pro Search
+Context Length: 200000
+----------------------------------------
+ID: mistralai/voxtral-small-24b-2507
+Name: Mistral: Voxtral Small 24B 2507
+Context Length: 32000
+----------------------------------------
+ID: openai/gpt-oss-safeguard-20b
+Name: OpenAI: gpt-oss-safeguard-20b
+Context Length: 131072
+----------------------------------------
+ID: nvidia/nemotron-nano-12b-v2-vl:free
+Name: NVIDIA: Nemotron Nano 12B 2 VL (free)
+Context Length: 128000
+----------------------------------------
+ID: minimax/minimax-m2
+Name: MiniMax: MiniMax M2
+Context Length: 204800
+----------------------------------------
+ID: qwen/qwen3-vl-32b-instruct
+Name: Qwen: Qwen3 VL 32B Instruct
+Context Length: 262144
+----------------------------------------
+ID: ibm-granite/granite-4.0-h-micro
+Name: IBM: Granite 4.0 Micro
+Context Length: 131000
+----------------------------------------
+ID: microsoft/phi-4-mini-instruct
+Name: Microsoft: Phi 4 Mini Instruct
+Context Length: 131072
+----------------------------------------
+ID: openai/gpt-5-image-mini
+Name: OpenAI: GPT-5 Image Mini
+Context Length: 400000
+----------------------------------------
+ID: anthropic/claude-haiku-4.5
+Name: Anthropic: Claude Haiku 4.5
+Context Length: 200000
+----------------------------------------
+ID: qwen/qwen3-vl-8b-thinking
+Name: Qwen: Qwen3 VL 8B Thinking
+Context Length: 256000
+----------------------------------------
+ID: qwen/qwen3-vl-8b-instruct
+Name: Qwen: Qwen3 VL 8B Instruct
+Context Length: 256000
+----------------------------------------
+ID: openai/gpt-5-image
+Name: OpenAI: GPT-5 Image
+Context Length: 400000
+----------------------------------------
+ID: openai/o3-deep-research
+Name: OpenAI: o3 Deep Research
+Context Length: 200000
+----------------------------------------
+ID: openai/o4-mini-deep-research
+Name: OpenAI: o4 Mini Deep Research
+Context Length: 200000
+----------------------------------------
+ID: nvidia/llama-3.3-nemotron-super-49b-v1.5
+Name: NVIDIA: Llama 3.3 Nemotron Super 49B V1.5
+Context Length: 131072
+----------------------------------------
+ID: google/gemini-2.5-flash-image
+Name: Google: Nano Banana (Gemini 2.5 Flash Image)
+Context Length: 32768
+----------------------------------------
+ID: qwen/qwen3-vl-30b-a3b-thinking
+Name: Qwen: Qwen3 VL 30B A3B Thinking
+Context Length: 131072
+----------------------------------------
+ID: qwen/qwen3-vl-30b-a3b-instruct
+Name: Qwen: Qwen3 VL 30B A3B Instruct
+Context Length: 262144
+----------------------------------------
+ID: openai/gpt-5-pro
+Name: OpenAI: GPT-5 Pro
+Context Length: 400000
+----------------------------------------
+ID: z-ai/glm-4.6
+Name: Z.ai: GLM 4.6
+Context Length: 202752
+----------------------------------------
+ID: anthropic/claude-sonnet-4.5
+Name: Anthropic: Claude Sonnet 4.5
+Context Length: 1000000
+----------------------------------------
+ID: deepseek/deepseek-v3.2-exp
+Name: DeepSeek: DeepSeek V3.2 Exp
+Context Length: 163840
+----------------------------------------
+ID: thedrummer/cydonia-24b-v4.1
+Name: TheDrummer: Cydonia 24B V4.1
+Context Length: 131072
+----------------------------------------
+ID: relace/relace-apply-3
+Name: Relace: Relace Apply 3
+Context Length: 256000
+----------------------------------------
+ID: google/gemini-2.5-flash-lite-preview-09-2025
+Name: Google: Gemini 2.5 Flash Lite Preview 09-2025
+Context Length: 1048576
+----------------------------------------
+ID: qwen/qwen3-vl-235b-a22b-thinking
+Name: Qwen: Qwen3 VL 235B A22B Thinking
+Context Length: 131072
+----------------------------------------
+ID: qwen/qwen3-vl-235b-a22b-instruct
+Name: Qwen: Qwen3 VL 235B A22B Instruct
+Context Length: 262144
+----------------------------------------
+ID: qwen/qwen3-max
+Name: Qwen: Qwen3 Max
+Context Length: 262144
+----------------------------------------
+ID: qwen/qwen3-coder-plus
+Name: Qwen: Qwen3 Coder Plus
+Context Length: 1000000
+----------------------------------------
+ID: openai/gpt-5-codex
+Name: OpenAI: GPT-5 Codex
+Context Length: 400000
+----------------------------------------
+ID: deepseek/deepseek-v3.1-terminus
+Name: DeepSeek: DeepSeek V3.1 Terminus
+Context Length: 163840
+----------------------------------------
+ID: qwen/qwen3-coder-flash
+Name: Qwen: Qwen3 Coder Flash
+Context Length: 1000000
+----------------------------------------
+ID: qwen/qwen3-next-80b-a3b-thinking
+Name: Qwen: Qwen3 Next 80B A3B Thinking
+Context Length: 262144
+----------------------------------------
+ID: qwen/qwen3-next-80b-a3b-instruct:free
+Name: Qwen: Qwen3 Next 80B A3B Instruct (free)
+Context Length: 262144
+----------------------------------------
+ID: qwen/qwen3-next-80b-a3b-instruct
+Name: Qwen: Qwen3 Next 80B A3B Instruct
+Context Length: 262144
+----------------------------------------
+ID: qwen/qwen-plus-2025-07-28:thinking
+Name: Qwen: Qwen Plus 0728 (thinking)
+Context Length: 1000000
+----------------------------------------
+ID: qwen/qwen-plus-2025-07-28
+Name: Qwen: Qwen Plus 0728
+Context Length: 1000000
+----------------------------------------
+ID: nvidia/nemotron-nano-9b-v2:free
+Name: NVIDIA: Nemotron Nano 9B V2 (free)
+Context Length: 128000
+----------------------------------------
+ID: moonshotai/kimi-k2-0905
+Name: MoonshotAI: Kimi K2 0905
+Context Length: 262144
+----------------------------------------
+ID: qwen/qwen3-30b-a3b-thinking-2507
+Name: Qwen: Qwen3 30B A3B Thinking 2507
+Context Length: 131072
+----------------------------------------
+ID: nousresearch/hermes-4-70b
+Name: Nous: Hermes 4 70B
+Context Length: 131072
+----------------------------------------
+ID: nousresearch/hermes-4-405b
+Name: Nous: Hermes 4 405B
+Context Length: 131072
+----------------------------------------
+ID: deepseek/deepseek-chat-v3.1
+Name: DeepSeek: DeepSeek V3.1
+Context Length: 163840
+----------------------------------------
+ID: mistralai/mistral-medium-3.1
+Name: Mistral: Mistral Medium 3.1
+Context Length: 131072
+----------------------------------------
+ID: z-ai/glm-4.5v
+Name: Z.ai: GLM 4.5V
+Context Length: 65536
+----------------------------------------
+ID: ai21/jamba-large-1.7
+Name: AI21: Jamba Large 1.7
+Context Length: 256000
+----------------------------------------
+ID: openai/gpt-5-chat
+Name: OpenAI: GPT-5 Chat
+Context Length: 128000
+----------------------------------------
+ID: openai/gpt-5
+Name: OpenAI: GPT-5
+Context Length: 400000
+----------------------------------------
+ID: openai/gpt-5-mini
+Name: OpenAI: GPT-5 Mini
+Context Length: 400000
+----------------------------------------
+ID: openai/gpt-5-nano
+Name: OpenAI: GPT-5 Nano
+Context Length: 400000
+----------------------------------------
+ID: openai/gpt-oss-120b:free
+Name: OpenAI: gpt-oss-120b (free)
+Context Length: 131072
+----------------------------------------
+ID: openai/gpt-oss-120b
+Name: OpenAI: gpt-oss-120b
+Context Length: 131072
+----------------------------------------
+ID: openai/gpt-oss-20b:free
+Name: OpenAI: gpt-oss-20b (free)
+Context Length: 131072
+----------------------------------------
+ID: openai/gpt-oss-20b
+Name: OpenAI: gpt-oss-20b
+Context Length: 131072
+----------------------------------------
+ID: anthropic/claude-opus-4.1
+Name: Anthropic: Claude Opus 4.1
+Context Length: 200000
+----------------------------------------
+ID: mistralai/codestral-2508
+Name: Mistral: Codestral 2508
+Context Length: 256000
+----------------------------------------
+ID: qwen/qwen3-coder-30b-a3b-instruct
+Name: Qwen: Qwen3 Coder 30B A3B Instruct
+Context Length: 160000
+----------------------------------------
+ID: qwen/qwen3-30b-a3b-instruct-2507
+Name: Qwen: Qwen3 30B A3B Instruct 2507
+Context Length: 131072
+----------------------------------------
+ID: z-ai/glm-4.5
+Name: Z.ai: GLM 4.5
+Context Length: 131072
+----------------------------------------
+ID: z-ai/glm-4.5-air
+Name: Z.ai: GLM 4.5 Air
+Context Length: 131072
+----------------------------------------
+ID: qwen/qwen3-235b-a22b-thinking-2507
+Name: Qwen: Qwen3 235B A22B Thinking 2507
+Context Length: 262144
+----------------------------------------
+ID: qwen/qwen3-coder:free
+Name: Qwen: Qwen3 Coder 480B A35B (free)
+Context Length: 1048576
+----------------------------------------
+ID: qwen/qwen3-coder
+Name: Qwen: Qwen3 Coder 480B A35B
+Context Length: 1048576
+----------------------------------------
+ID: bytedance/ui-tars-1.5-7b
+Name: ByteDance: UI-TARS 7B 
+Context Length: 128000
+----------------------------------------
+ID: google/gemini-2.5-flash-lite
+Name: Google: Gemini 2.5 Flash Lite
+Context Length: 1048576
+----------------------------------------
+ID: qwen/qwen3-235b-a22b-2507
+Name: Qwen: Qwen3 235B A22B Instruct 2507
+Context Length: 262144
+----------------------------------------
+ID: switchpoint/router
+Name: Switchpoint Router
+Context Length: 131072
+----------------------------------------
+ID: moonshotai/kimi-k2
+Name: MoonshotAI: Kimi K2 0711
+Context Length: 131072
+----------------------------------------
+ID: cognitivecomputations/dolphin-mistral-24b-venice-edition:free
+Name: Venice: Uncensored (free)
+Context Length: 32768
+----------------------------------------
+ID: tencent/hunyuan-a13b-instruct
+Name: Tencent: Hunyuan A13B Instruct
+Context Length: 131072
+----------------------------------------
+ID: morph/morph-v3-large
+Name: Morph: Morph V3 Large
+Context Length: 262144
+----------------------------------------
+ID: morph/morph-v3-fast
+Name: Morph: Morph V3 Fast
+Context Length: 81920
+----------------------------------------
+ID: baidu/ernie-4.5-vl-424b-a47b
+Name: Baidu: ERNIE 4.5 VL 424B A47B 
+Context Length: 131072
+----------------------------------------
+ID: mistralai/mistral-small-3.2-24b-instruct
+Name: Mistral: Mistral Small 3.2 24B
+Context Length: 128000
+----------------------------------------
+ID: minimax/minimax-m1
+Name: MiniMax: MiniMax M1
+Context Length: 1000000
+----------------------------------------
+ID: google/gemini-2.5-flash
+Name: Google: Gemini 2.5 Flash
+Context Length: 1048576
+----------------------------------------
+ID: google/gemini-2.5-pro
+Name: Google: Gemini 2.5 Pro
+Context Length: 1048576
+----------------------------------------
+ID: openai/o3-pro
+Name: OpenAI: o3 Pro
+Context Length: 200000
+----------------------------------------
+ID: google/gemini-2.5-pro-preview
+Name: Google: Gemini 2.5 Pro Preview 06-05
+Context Length: 1048576
+----------------------------------------
+ID: deepseek/deepseek-r1-0528
+Name: DeepSeek: R1 0528
+Context Length: 163840
+----------------------------------------
+ID: anthropic/claude-opus-4
+Name: Anthropic: Claude Opus 4
+Context Length: 200000
+----------------------------------------
+ID: anthropic/claude-sonnet-4
+Name: Anthropic: Claude Sonnet 4
+Context Length: 1000000
+----------------------------------------
+ID: google/gemma-3n-e4b-it
+Name: Google: Gemma 3n 4B
+Context Length: 32768
+----------------------------------------
+ID: mistralai/mistral-medium-3
+Name: Mistral: Mistral Medium 3
+Context Length: 131072
+----------------------------------------
+ID: google/gemini-2.5-pro-preview-05-06
+Name: Google: Gemini 2.5 Pro Preview 05-06
+Context Length: 1048576
+----------------------------------------
+ID: arcee-ai/virtuoso-large
+Name: Arcee AI: Virtuoso Large
+Context Length: 131072
+----------------------------------------
+ID: arcee-ai/coder-large
+Name: Arcee AI: Coder Large
+Context Length: 32768
+----------------------------------------
+ID: meta-llama/llama-guard-4-12b
+Name: Meta: Llama Guard 4 12B
+Context Length: 163840
+----------------------------------------
+ID: qwen/qwen3-30b-a3b
+Name: Qwen: Qwen3 30B A3B
+Context Length: 131072
+----------------------------------------
+ID: qwen/qwen3-8b
+Name: Qwen: Qwen3 8B
+Context Length: 131072
+----------------------------------------
+ID: qwen/qwen3-14b
+Name: Qwen: Qwen3 14B
+Context Length: 131702
+----------------------------------------
+ID: qwen/qwen3-32b
+Name: Qwen: Qwen3 32B
+Context Length: 131072
+----------------------------------------
+ID: qwen/qwen3-235b-a22b
+Name: Qwen: Qwen3 235B A22B
+Context Length: 131072
+----------------------------------------
+ID: openai/o4-mini-high
+Name: OpenAI: o4 Mini High
+Context Length: 200000
+----------------------------------------
+ID: openai/o3
+Name: OpenAI: o3
+Context Length: 200000
+----------------------------------------
+ID: openai/o4-mini
+Name: OpenAI: o4 Mini
+Context Length: 200000
+----------------------------------------
+ID: openai/gpt-4.1
+Name: OpenAI: GPT-4.1
+Context Length: 1047576
+----------------------------------------
+ID: openai/gpt-4.1-mini
+Name: OpenAI: GPT-4.1 Mini
+Context Length: 1047576
+----------------------------------------
+ID: openai/gpt-4.1-nano
+Name: OpenAI: GPT-4.1 Nano
+Context Length: 1047576
+----------------------------------------
+ID: meta-llama/llama-4-maverick
+Name: Meta: Llama 4 Maverick
+Context Length: 1048576
+----------------------------------------
+ID: meta-llama/llama-4-scout
+Name: Meta: Llama 4 Scout
+Context Length: 10000000
+----------------------------------------
+ID: deepseek/deepseek-chat-v3-0324
+Name: DeepSeek: DeepSeek V3 0324
+Context Length: 163840
+----------------------------------------
+ID: openai/o1-pro
+Name: OpenAI: o1-pro
+Context Length: 200000
+----------------------------------------
+ID: mistralai/mistral-small-3.1-24b-instruct
+Name: Mistral: Mistral Small 3.1 24B
+Context Length: 128000
+----------------------------------------
+ID: google/gemma-3-4b-it
+Name: Google: Gemma 3 4B
+Context Length: 131072
+----------------------------------------
+ID: google/gemma-3-12b-it
+Name: Google: Gemma 3 12B
+Context Length: 131072
+----------------------------------------
+ID: cohere/command-a
+Name: Cohere: Command A
+Context Length: 256000
+----------------------------------------
+ID: openai/gpt-4o-mini-search-preview
+Name: OpenAI: GPT-4o-mini Search Preview
+Context Length: 128000
+----------------------------------------
+ID: openai/gpt-4o-search-preview
+Name: OpenAI: GPT-4o Search Preview
+Context Length: 128000
+----------------------------------------
+ID: rekaai/reka-flash-3
+Name: Reka Flash 3
+Context Length: 65536
+----------------------------------------
+ID: google/gemma-3-27b-it
+Name: Google: Gemma 3 27B
+Context Length: 131072
+----------------------------------------
+ID: thedrummer/skyfall-36b-v2
+Name: TheDrummer: Skyfall 36B V2
+Context Length: 32768
+----------------------------------------
+ID: perplexity/sonar-reasoning-pro
+Name: Perplexity: Sonar Reasoning Pro
+Context Length: 128000
+----------------------------------------
+ID: perplexity/sonar-pro
+Name: Perplexity: Sonar Pro
+Context Length: 200000
+----------------------------------------
+ID: perplexity/sonar-deep-research
+Name: Perplexity: Sonar Deep Research
+Context Length: 128000
+----------------------------------------
+ID: mistralai/mistral-saba
+Name: Mistral: Saba
+Context Length: 32768
+----------------------------------------
+ID: openai/o3-mini-high
+Name: OpenAI: o3 Mini High
+Context Length: 200000
+----------------------------------------
+ID: aion-labs/aion-1.0
+Name: AionLabs: Aion-1.0
+Context Length: 131072
+----------------------------------------
+ID: aion-labs/aion-1.0-mini
+Name: AionLabs: Aion-1.0-Mini
+Context Length: 131072
+----------------------------------------
+ID: aion-labs/aion-rp-llama-3.1-8b
+Name: AionLabs: Aion-RP 1.0 (8B)
+Context Length: 32768
+----------------------------------------
+ID: qwen/qwen2.5-vl-72b-instruct
+Name: Qwen: Qwen2.5 VL 72B Instruct
+Context Length: 131072
+----------------------------------------
+ID: qwen/qwen-plus
+Name: Qwen: Qwen-Plus
+Context Length: 1000000
+----------------------------------------
+ID: openai/o3-mini
+Name: OpenAI: o3 Mini
+Context Length: 200000
+----------------------------------------
+ID: mistralai/mistral-small-24b-instruct-2501
+Name: Mistral: Mistral Small 3
+Context Length: 32768
+----------------------------------------
+ID: perplexity/sonar
+Name: Perplexity: Sonar
+Context Length: 127072
+----------------------------------------
+ID: deepseek/deepseek-r1-distill-llama-70b
+Name: DeepSeek: R1 Distill Llama 70B
+Context Length: 128000
+----------------------------------------
+ID: deepseek/deepseek-r1
+Name: DeepSeek: R1
+Context Length: 163840
+----------------------------------------
+ID: minimax/minimax-01
+Name: MiniMax: MiniMax-01
+Context Length: 1000192
+----------------------------------------
+ID: microsoft/phi-4
+Name: Microsoft: Phi 4
+Context Length: 16384
+----------------------------------------
+ID: sao10k/l3.1-70b-hanami-x1
+Name: Sao10K: Llama 3.1 70B Hanami x1
+Context Length: 16000
+----------------------------------------
+ID: deepseek/deepseek-chat
+Name: DeepSeek: DeepSeek V3
+Context Length: 131072
+----------------------------------------
+ID: sao10k/l3.3-euryale-70b
+Name: Sao10K: Llama 3.3 Euryale 70B
+Context Length: 131072
+----------------------------------------
+ID: openai/o1
+Name: OpenAI: o1
+Context Length: 200000
+----------------------------------------
+ID: cohere/command-r7b-12-2024
+Name: Cohere: Command R7B (12-2024)
+Context Length: 128000
+----------------------------------------
+ID: meta-llama/llama-3.3-70b-instruct:free
+Name: Meta: Llama 3.3 70B Instruct (free)
+Context Length: 131072
+----------------------------------------
+ID: meta-llama/llama-3.3-70b-instruct
+Name: Meta: Llama 3.3 70B Instruct
+Context Length: 131072
+----------------------------------------
+ID: amazon/nova-lite-v1
+Name: Amazon: Nova Lite 1.0
+Context Length: 300000
+----------------------------------------
+ID: amazon/nova-micro-v1
+Name: Amazon: Nova Micro 1.0
+Context Length: 128000
+----------------------------------------
+ID: amazon/nova-pro-v1
+Name: Amazon: Nova Pro 1.0
+Context Length: 300000
+----------------------------------------
+ID: openai/gpt-4o-2024-11-20
+Name: OpenAI: GPT-4o (2024-11-20)
+Context Length: 128000
+----------------------------------------
+ID: mistralai/mistral-large-2407
+Name: Mistral Large 2407
+Context Length: 131072
+----------------------------------------
+ID: qwen/qwen-2.5-coder-32b-instruct
+Name: Qwen2.5 Coder 32B Instruct
+Context Length: 128000
+----------------------------------------
+ID: thedrummer/unslopnemo-12b
+Name: TheDrummer: UnslopNemo 12B
+Context Length: 32768
+----------------------------------------
+ID: anthracite-org/magnum-v4-72b
+Name: Magnum v4 72B
+Context Length: 32768
+----------------------------------------
+ID: qwen/qwen-2.5-7b-instruct
+Name: Qwen: Qwen2.5 7B Instruct
+Context Length: 131072
+----------------------------------------
+ID: inflection/inflection-3-productivity
+Name: Inflection: Inflection 3 Productivity
+Context Length: 8000
+----------------------------------------
+ID: inflection/inflection-3-pi
+Name: Inflection: Inflection 3 Pi
+Context Length: 8000
+----------------------------------------
+ID: thedrummer/rocinante-12b
+Name: TheDrummer: Rocinante 12B
+Context Length: 32768
+----------------------------------------
+ID: meta-llama/llama-3.2-3b-instruct:free
+Name: Meta: Llama 3.2 3B Instruct (free)
+Context Length: 131072
+----------------------------------------
+ID: meta-llama/llama-3.2-3b-instruct
+Name: Meta: Llama 3.2 3B Instruct
+Context Length: 131072
+----------------------------------------
+ID: meta-llama/llama-3.2-1b-instruct
+Name: Meta: Llama 3.2 1B Instruct
+Context Length: 131072
+----------------------------------------
+ID: meta-llama/llama-3.2-11b-vision-instruct
+Name: Meta: Llama 3.2 11B Vision Instruct
+Context Length: 131072
+----------------------------------------
+ID: qwen/qwen-2.5-72b-instruct
+Name: Qwen2.5 72B Instruct
+Context Length: 131072
+----------------------------------------
+ID: cohere/command-r-plus-08-2024
+Name: Cohere: Command R+ (08-2024)
+Context Length: 128000
+----------------------------------------
+ID: cohere/command-r-08-2024
+Name: Cohere: Command R (08-2024)
+Context Length: 128000
+----------------------------------------
+ID: sao10k/l3.1-euryale-70b
+Name: Sao10K: Llama 3.1 Euryale 70B v2.2
+Context Length: 131072
+----------------------------------------
+ID: nousresearch/hermes-3-llama-3.1-70b
+Name: Nous: Hermes 3 70B Instruct
+Context Length: 131072
+----------------------------------------
+ID: nousresearch/hermes-3-llama-3.1-405b:free
+Name: Nous: Hermes 3 405B Instruct (free)
+Context Length: 131072
+----------------------------------------
+ID: nousresearch/hermes-3-llama-3.1-405b
+Name: Nous: Hermes 3 405B Instruct
+Context Length: 131072
+----------------------------------------
+ID: sao10k/l3-lunaris-8b
+Name: Sao10K: Llama 3 8B Lunaris
+Context Length: 8192
+----------------------------------------
+ID: openai/gpt-4o-2024-08-06
+Name: OpenAI: GPT-4o (2024-08-06)
+Context Length: 128000
+----------------------------------------
+ID: meta-llama/llama-3.1-8b-instruct
+Name: Meta: Llama 3.1 8B Instruct
+Context Length: 131072
+----------------------------------------
+ID: meta-llama/llama-3.1-70b-instruct
+Name: Meta: Llama 3.1 70B Instruct
+Context Length: 131072
+----------------------------------------
+ID: mistralai/mistral-nemo
+Name: Mistral: Mistral Nemo
+Context Length: 131072
+----------------------------------------
+ID: openai/gpt-4o-mini-2024-07-18
+Name: OpenAI: GPT-4o-mini (2024-07-18)
+Context Length: 128000
+----------------------------------------
+ID: openai/gpt-4o-mini
+Name: OpenAI: GPT-4o-mini
+Context Length: 128000
+----------------------------------------
+ID: google/gemma-2-27b-it
+Name: Google: Gemma 2 27B
+Context Length: 8192
+----------------------------------------
+ID: openai/gpt-4o-2024-05-13
+Name: OpenAI: GPT-4o (2024-05-13)
+Context Length: 128000
+----------------------------------------
+ID: openai/gpt-4o
+Name: OpenAI: GPT-4o
+Context Length: 128000
+----------------------------------------
+ID: meta-llama/llama-3-8b-instruct
+Name: Meta: Llama 3 8B Instruct
+Context Length: 8192
+----------------------------------------
+ID: mistralai/mixtral-8x22b-instruct
+Name: Mistral: Mixtral 8x22B Instruct
+Context Length: 65536
+----------------------------------------
+ID: microsoft/wizardlm-2-8x22b
+Name: WizardLM-2 8x22B
+Context Length: 65536
+----------------------------------------
+ID: openai/gpt-4-turbo
+Name: OpenAI: GPT-4 Turbo
+Context Length: 128000
+----------------------------------------
+ID: anthropic/claude-3-haiku
+Name: Anthropic: Claude 3 Haiku
+Context Length: 200000
+----------------------------------------
+ID: mistralai/mistral-large
+Name: Mistral Large
+Context Length: 128000
+----------------------------------------
+ID: openai/gpt-4-turbo-preview
+Name: OpenAI: GPT-4 Turbo Preview
+Context Length: 128000
+----------------------------------------
+ID: openai/gpt-3.5-turbo-0613
+Name: OpenAI: GPT-3.5 Turbo (older v0613)
+Context Length: 4095
+----------------------------------------
+ID: openrouter/auto
+Name: Auto Router
+Context Length: 2000000
+----------------------------------------
+ID: openai/gpt-3.5-turbo-instruct
+Name: OpenAI: GPT-3.5 Turbo Instruct
+Context Length: 4095
+----------------------------------------
+ID: openai/gpt-3.5-turbo-16k
+Name: OpenAI: GPT-3.5 Turbo 16k
+Context Length: 16385
+----------------------------------------
+ID: mancer/weaver
+Name: Mancer: Weaver (alpha)
+Context Length: 8000
+----------------------------------------
+ID: undi95/remm-slerp-l2-13b
+Name: ReMM SLERP 13B
+Context Length: 6144
+----------------------------------------
+ID: gryphe/mythomax-l2-13b
+Name: MythoMax 13B
+Context Length: 4096
+----------------------------------------
+ID: openai/gpt-4
+Name: OpenAI: GPT-4
+Context Length: 8191
+----------------------------------------
+ID: openai/gpt-3.5-turbo
+Name: OpenAI: GPT-3.5 Turbo
+Context Length: 16385
+----------------------------------------
